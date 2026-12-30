@@ -24,7 +24,7 @@ import android.widget.TextView
 import kotlin.math.abs
 
 /**
- * Floating status overlay for DroidAgent — built by the Omar AI team.
+ * Floating status overlay for DroidAgent — built by the Amr Ai team.
  *
  * Shows the live agent status OUTSIDE the app, floating above every other
  * screen. Starts as a small draggable bubble; tapping it expands into a
@@ -343,7 +343,7 @@ class FloatingWidgetService : Service() {
             @Suppress("DEPRECATION") Notification.Builder(this)
         return builder
             .setContentTitle("DroidAgent يعمل")
-            .setContentText("الوكيل يتحكم في الجهاز — من فريق Omar AI")
+            .setContentText("الوكيل يتحكم في الجهاز — من فريق Amr Ai")
             .setSmallIcon(android.R.drawable.ic_menu_manage)
             .setContentIntent(pi)
             .setOngoing(true)

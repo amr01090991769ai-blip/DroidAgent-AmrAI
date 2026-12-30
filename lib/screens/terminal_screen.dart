@@ -6,7 +6,7 @@ import '../widgets/common_widgets.dart';
 
 /// In-app terminal powered by the built-in native shell engine (no external
 /// Termux needed). Lets the user run real system commands and see genuine
-/// output — proving the terminal control channel works. Built by Omar AI team.
+/// output — proving the terminal control channel works. Built by Amr Ai team.
 class TerminalScreen extends StatefulWidget {
   const TerminalScreen({super.key});
 
@@ -28,7 +28,7 @@ class _TerminalScreenState extends State<TerminalScreen> {
     'pm list packages -3',
     'settings get system screen_brightness',
     'ls /sdcard',
-    'echo مرحباً من فريق Omar AI',
+    'echo مرحباً من فريق Amr Ai',
   ];
 
   @override

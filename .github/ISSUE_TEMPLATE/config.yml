@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: الإبلاغ الخاص عن ثغرة أمنية
+    url: https://github.com/amr01090991769ai-blip/DroidAgent-AmrAI/security/advisories/new
+    about: لا تنشر تفاصيل الثغرات أو خطوات استغلالها في Issue عام. استخدم الإبلاغ الخاص إن كان مفعّلًا في المستودع.
+  - name: موقع شركة Amr Ai
+    url: https://amr-ai-website.mwr0855.workers.dev/
+    about: معلومات الشركة وقناة التواصل الرسمية.

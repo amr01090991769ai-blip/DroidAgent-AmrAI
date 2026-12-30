@@ -1,0 +1,83 @@
+name: الإبلاغ عن خطأ
+description: أبلغ عن مشكلة قابلة لإعادة الإنتاج في DroidAgent
+title: "[خطأ]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شكرًا لمساعدتنا على تحسين DroidAgent. **لا ترفق مفاتيح API أو كلمات مرور أو بيانات شخصية أو محتوى شاشة حساس.** لا تستخدم هذا النموذج للإبلاغ عن ثغرات أمنية؛ استخدم الإبلاغ الخاص إن كان متاحًا.
+  - type: input
+    id: version
+    attributes:
+      label: إصدار التطبيق
+      description: رقم الإصدار أو commit الذي اختبرت عليه.
+      placeholder: 1.0.0 أو hash commit
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: الجهاز وإصدار Android
+      description: اذكر طراز الجهاز وإصدار Android، دون أي معرّف شخصي للجهاز.
+      placeholder: Pixel 7 / Android 14
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: وصف المشكلة
+      description: ماذا حدث؟ أزل أي أسماء أو أرقام أو بيانات خاصة من الوصف.
+      placeholder: وصف مختصر وواضح للمشكلة
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: خطوات إعادة المشكلة
+      description: اكتب خطوات بسيطة لإعادة ظهور الخطأ.
+      placeholder: |
+        1. افتح …
+        2. اضغط …
+        3. تظهر المشكلة …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: السلوك المتوقع والسلوك الفعلي
+      description: وضّح الفرق بين ما توقعت حدوثه وما حدث بالفعل.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: الجزء المتأثر
+      options:
+        - الوكيل
+        - النماذج ومفاتيح API
+        - المهارات
+        - الطرفية
+        - إمكانية الوصول أو النافذة العائمة
+        - البناء أو التثبيت
+        - التوثيق
+        - أخرى
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: سجلات منقّحة (اختياري)
+      description: أزل الأسرار والرموز ومعرّفات المستخدمين ومحتوى الشاشة قبل اللصق. لا ترفق سجلات كاملة غير منقّحة.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: تأكيدات
+      options:
+        - label: بحثت في Issues ولم أجد بلاغًا مطابقًا.
+          required: true
+        - label: حذفت من البلاغ أي مفاتيح أو كلمات مرور أو بيانات شخصية.
+          required: true

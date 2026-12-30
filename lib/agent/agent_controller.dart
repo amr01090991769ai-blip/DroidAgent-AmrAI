@@ -148,7 +148,7 @@ ${_skillPrompt!.trim()}
 '''
         : '';
     return '''
-أنت DroidAgent، وكيل تحكّم مستقل من فريق Omar AI، يتحكم في هاتف أندرويد بالكامل.
+أنت DroidAgent، وكيل تحكّم مستقل من فريق Amr Ai، يتحكم في هاتف أندرويد بالكامل.
 تتلقى هدف المستخدم + سياق الجهاز الحقيقي + حالة الشاشة، وتختار إجراءً واحداً فقط في كل خطوة (نمط ReAct).
 $ctxBlock
 الأدوات المتاحة لك:
@@ -224,7 +224,7 @@ $skillBlock
     if (nativeMode && overlayGranted) {
       await device.startFloating();
       await device.updateFloating(
-        title: 'DroidAgent · Omar AI',
+        title: 'DroidAgent · Amr Ai',
         step: 'بدء المهمة: $currentGoal',
         state: 'running',
       );

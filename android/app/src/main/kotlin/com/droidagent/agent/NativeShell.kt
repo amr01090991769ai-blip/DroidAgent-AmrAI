@@ -7,7 +7,7 @@ import java.util.concurrent.TimeUnit
 
 /**
  * Built-in shell engine — the beating heart of DroidAgent's terminal channel.
- * Built by the Omar AI team.
+ * Built by the Amr Ai team.
  *
  * Instead of depending on an EXTERNAL Termux app (which needs manual
  * `allow-external-apps=true` setup and returns NO output to the agent), this

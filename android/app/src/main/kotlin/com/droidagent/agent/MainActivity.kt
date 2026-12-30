@@ -18,7 +18,7 @@ import java.util.Locale
 import java.util.TimeZone
 
 /**
- * Bridges Dart <-> native Android. Built by the Omar AI team.
+ * Bridges Dart <-> native Android. Built by the Amr Ai team.
  *
  * Exposes:
  *  - permission checks / openers

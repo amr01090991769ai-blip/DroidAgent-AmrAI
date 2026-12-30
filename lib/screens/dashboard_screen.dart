@@ -99,7 +99,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     fontSize: 20,
                     fontWeight: FontWeight.w900,
                     letterSpacing: 0.5)),
-            Text('وكيل أندرويد مستقل · من فريق Omar AI',
+            Text('وكيل أندرويد مستقل · من فريق Amr Ai',
                 style: AppTheme.mono(
                     size: 10.5, color: AppColors.textSecondary)),
           ],

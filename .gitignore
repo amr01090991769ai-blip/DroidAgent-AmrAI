@@ -43,3 +43,14 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Local credentials and signing material (never commit real secrets)
+.env
+.env.*
+!.env.example
+/android/key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.mobileprovision

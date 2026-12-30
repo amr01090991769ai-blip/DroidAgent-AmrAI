@@ -217,7 +217,7 @@ class SystemScreen extends StatelessWidget {
                     style:
                         AppTheme.mono(size: 10, color: AppColors.textFaint)),
                 const SizedBox(height: 4),
-                Text('تطوير فريق Omar AI',
+                Text('تطوير فريق Amr Ai',
                     style: AppTheme.mono(
                         size: 10, color: AppColors.textSecondary)),
               ],

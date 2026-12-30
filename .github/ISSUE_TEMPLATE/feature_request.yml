@@ -1,0 +1,54 @@
+name: اقتراح ميزة
+description: اقترح تحسينًا أو قدرة جديدة لمشروع DroidAgent
+title: "[ميزة]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        نرحّب بأفكار التطوير. صِف المشكلة أو الحاجة، ولا تضع بيانات مستخدمين أو أسرارًا أو مفاتيح API في الطلب.
+  - type: textarea
+    id: problem
+    attributes:
+      label: المشكلة أو الحاجة
+      description: ما الصعوبة التي تواجهها؟ ومن المستفيد من حلّها؟
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: الحل المقترح
+      description: اشرح كيف تتوقع أن تعمل الميزة.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: البدائل أو السياق الإضافي (اختياري)
+      description: هل جرّبت طريقة أخرى؟ أضف سياقًا غير حساس فقط.
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: الجزء المتأثر
+      options:
+        - تجربة الوكيل
+        - دعم النماذج
+        - المهارات
+        - الطرفية
+        - إمكانية الوصول
+        - الخصوصية أو السلامة
+        - التوثيق أو المطورون
+        - أخرى
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: تأكيدات
+      options:
+        - label: بحثت في Issues ولم أجد اقتراحًا مطابقًا.
+          required: true
+        - label: لا يتضمن الاقتراح بيانات شخصية أو أسرارًا.
+          required: true
