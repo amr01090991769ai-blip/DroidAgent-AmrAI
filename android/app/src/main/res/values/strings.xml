@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DroidAgent</string>
+    <string name="accessibility_service_label">DroidAgent</string>
+    <string name="accessibility_service_description">يحتاج DroidAgent هذه الصلاحية لقراءة محتوى الشاشة وتنفيذ النقر والكتابة والسحب تلقائياً لتنفيذ مهامك.</string>
+</resources>
